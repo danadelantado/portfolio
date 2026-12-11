@@ -39,8 +39,8 @@ export async function POST(request) {
       from: "Portfolio <onboarding@resend.dev>",
       to: [to],
       reply_to: email, // pressing "Reply" answers the visitor directly
-      subject: `Portfolio contact: ${name}`,
-      text: `${message}\n\n— ${name} <${email}>`,
+      subject: `Nuevo contacto desde portafolio: ${name}`,
+      text: `¡Alguien quiere ponerse en contacto mediante tu portafolio!:\nContacto: —${name} <${email}>\n\nMensaje: ${message}`,
     }),
   });
 
