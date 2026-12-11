@@ -249,3 +249,31 @@ footer { text-align: center; padding: 28px; font-size: 0.82rem; color: var(--mut
   .nav nav a { padding: 6px 7px; font-size: 0.7rem; }
   .lang button { padding: 4px 7px; font-size: 0.68rem; }
 }
+
+/* ── Contact form ── */
+.form { max-width: 620px; margin: 40px auto 0; text-align: left; display: grid; gap: 18px; }
+.form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form label span {
+  display: block; font: 0.72rem var(--mono); text-transform: uppercase;
+  letter-spacing: 0.12em; color: var(--muted); margin-bottom: 8px;
+}
+.form input, .form textarea {
+  width: 100%; font: inherit; color: var(--text); background: rgba(6, 4, 7, 0.6);
+  border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+  transition: border-color 0.25s, box-shadow 0.25s; resize: vertical;
+}
+.form input:focus, .form textarea:focus {
+  outline: none; border-color: var(--lav); box-shadow: 0 0 0 3px rgba(152, 130, 185, 0.18);
+}
+.form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form .btn { justify-self: start; }
+.form .btn:disabled { opacity: 0.6; cursor: wait; transform: none; }
+.status { min-height: 1.4em; font-size: 0.9rem; }
+.status.sent { color: #8fd8b0; }
+.status.error { color: #ff8fa8; }
+.or { margin-top: 36px; font: 0.72rem var(--mono); text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); }
+.or + .cta { margin-top: 14px; }
+
+@media (max-width: 560px) {
+  .form .row { grid-template-columns: 1fr; }
+}
