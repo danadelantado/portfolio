@@ -40,7 +40,7 @@ export async function POST(request) {
       to: [to],
       reply_to: email, // pressing "Reply" answers the visitor directly
       subject: `Nuevo contacto desde portafolio: ${name}`,
-      text: `¡Alguien quiere ponerse en contacto mediante tu portafolio!:\nContacto: —${name} <${email}>\n\nMensaje: ${message}`,
+      text: `¡Alguien quiere ponerse en contacto mediante tu portafolio!:\nContacto: —${name} <${email}>\n\n ${message}`,
     }),
   });
 
