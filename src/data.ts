@@ -116,7 +116,7 @@ const en: Content = {
     formMessage: "Message",
     formSend: "Send message",
     formSending: "Sending…",
-    formSuccess: "Thanks! Your message was sent. I'll get back to you soon.",
+    formSuccess: "Thanks! Your message was sent. I'll contact you soon.",
     formError: "Something went wrong. Please try again or email me directly.",
     formOr: "Or reach me directly",
     footer: "Built with React + TypeScript",
