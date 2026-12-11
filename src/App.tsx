@@ -300,7 +300,7 @@ function Contact({ t }: { t: Content }) {
       const email = String(data.get("email") ?? "");
       const message = String(data.get("message") ?? "");
       const subject = encodeURIComponent(`Portfolio contact: ${name}`);
-      const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+      const body = encodeURIComponent(`¡Alguien quiere ponerse en contacto mediante tu portafolio!:\nContacto: —${name} (${email})\n\nMensaje: ${message}`);
       window.location.href = `mailto:${t.profile.email}?subject=${subject}&body=${body}`;
       return;
     }
