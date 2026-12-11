@@ -1,7 +1,3 @@
-/**
- * ✏️  EDIT ONLY THIS FILE to personalize your portfolio.
- * Everything you see on the page comes from here, in English and Spanish.
- */
 
 export type Lang = "en" | "es";
 
@@ -36,7 +32,6 @@ export interface UI {
   education: string;
   location: string;
   projectsTitle: string;
-  code: string;
   demo: string;
   skillsTitle: string;
   contactTitle: string;
@@ -66,14 +61,11 @@ export interface Content {
 }
 
 /* ───────────── Contact form ─────────────
- * The form posts to the serverless function in api/contact.js (deployed on Vercel).
- * Leave it empty to make the form open the visitor's email app instead. */
+ * The form posts to the serverless function in api/contact.js (deployed on Vercel). */
 export const formEndpoint = "/api/contact";
 
-/* ───────────── Data shared by both languages (edit once) ───────────── */
-
 const shared = {
-  name: "Your Name",
+  name: "Daniela Adelantado",
   email: "daniela.adelantado@gmail.com",
   school: "Universidad Autónoma de Coahuila",
   period: "2022 — 2026",
@@ -87,14 +79,14 @@ const projectMeta = [
     accent: "#9882B9",
   },
   {
-    stack: ["HTML", "CSS", "JavaScript", "Tailwind CSS", "SVG"],
+    stack: ["HTML", "CSS", "JavaScript", "Tailwind CSS"],
     demo: "https://www.klammer.com.mx/",
     accent: "#c75b8a",
   },
 ];
 
 const skillItems = [
-  ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS", "AJAX", "SVG", "Flutter / Dart"],
+  ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS", "AJAX", "Flutter / Dart"],
   ["Node.js", "PHP", "Java", "C#", "MySQL", "PostgreSQL", "Supabase", "Qlik Sense"],
   ["GitHub", "Vite", "Vercel", "VS Code", "Apache NetBeans"],
 ];
@@ -111,7 +103,6 @@ const en: Content = {
     education: "Education",
     location: "Location",
     projectsTitle: "Projects",
-    code: "Code ↗",
     demo: "Demo ↗",
     skillsTitle: "Skills",
     contactTitle: "Contact",
@@ -133,7 +124,7 @@ const en: Content = {
   },
   profile: {
     name: shared.name,
-    role: "Software Developer",
+    role: "Front-End Developer",
     location: "Coahuila, Mexico",
     email: shared.email,
     typedLines: [
@@ -142,7 +133,7 @@ const en: Content = {
       "I learn fast. I ship with quality.",
     ],
     about: [
-      "I'm a recent Administrative Computer Systems graduate and software developer who blends technical rigor with an eye for visual detail. I love turning ideas into products that work well and look even better.",
+      "I'm a recent Computer Systems graduate and software developer who blends technical rigor with an eye for visual detail. I love turning ideas into products that work well and look even better.",
       "My projects have taught me to design architecture, write maintainable code, and solve real problems from start to finish. I'm looking for my first professional opportunity to keep growing on a team that values quality.",
     ],
     available: "Open to new opportunities",
@@ -201,7 +192,6 @@ const es: Content = {
     education: "Educación",
     location: "Ubicación",
     projectsTitle: "Proyectos",
-    code: "Código ↗",
     demo: "Demo ↗",
     skillsTitle: "Skills",
     contactTitle: "Contacto",
@@ -223,7 +213,7 @@ const es: Content = {
   },
   profile: {
     name: shared.name,
-    role: "Desarrolladora de Software",
+    role: "Desarrolladora Front-End",
     location: "Coahuila, México",
     email: shared.email,
     typedLines: [

@@ -43,7 +43,7 @@ function Nav({ t, lang, onLang }: { t: Content; lang: Lang; onLang: (l: Lang) =>
   return (
     <header className="nav">
       <a href="#home" className="logo" aria-label={t.ui.nav.home}>
-        <span>✦</span> {t.profile.name.split(" ")[0]}
+        <span>✦</span>
       </a>
       <nav>
         {SECTION_IDS.map((id) => (
@@ -198,11 +198,6 @@ function ProjectCard({ project, index, t }: { project: Project; index: number; t
         <header>
           <span className="num">0{index + 1}</span>
           <div className="links">
-            {project.repo && (
-              <a href={project.repo} target="_blank" rel="noreferrer">
-                {t.ui.code}
-              </a>
-            )}
             {project.demo && (
               <a href={project.demo} target="_blank" rel="noreferrer">
                 {t.ui.demo}
