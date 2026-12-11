@@ -125,7 +125,7 @@ const en: Content = {
   profile: {
     name: shared.name,
     role: "Front-End Developer",
-    location: "Coahuila, Mexico",
+    location: "Torreón, Coahuila, Mexico",
     email: shared.email,
     typedLines: [
       "I build interfaces that feel alive.",
@@ -214,7 +214,7 @@ const es: Content = {
   profile: {
     name: shared.name,
     role: "Desarrolladora Front-End",
-    location: "Coahuila, México",
+    location: "Torreón,Coahuila, México",
     email: shared.email,
     typedLines: [
       "Construyo interfaces que se sienten vivas.",
